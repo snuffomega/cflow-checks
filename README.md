@@ -6,7 +6,7 @@ Release files for `cflow-checks`, a docs checker a repo runs from its own root. 
 
 1. Commit two files at the repo's root: `cflow-checks.json`, which pins a release's `version` and its `cflow-checks.mjs` `sha256` and holds the `checks` settings (`{}` for the defaults), and the launcher `cflow-checks` from that release, executable.
 2. Run `./cflow-checks docs`. The launcher downloads the pinned release once, checks its SHA-256 against the pin and runs it.
-3. Run `./cflow-checks upgrade` to move the pin and the launcher to the newest release in the same major.
+3. Run `./cflow-checks upgrade` to move the pin and the launcher to the newest release in the same major, or, when the pin is already the newest, to refresh a launcher older than its release's.
 
 ## Versions
 
